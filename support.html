@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support &amp; FAQ — Cima</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="index.html">
+        <img src="icon.png" alt="Cima app icon">
+        <span>Cima</span>
+      </a>
+      <nav>
+        <a href="index.html">Overview</a>
+        <a href="support.html" class="active">Support</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <h1>Support &amp; FAQ</h1>
+    <p class="subtitle">Help getting started with Cima for your self-hosted Vikunja server.</p>
+
+    <section class="section-box">
+      <h2>Getting Started</h2>
+      <h3>1. Connect to your Vikunja server</h3>
+      <p>
+        Enter the base URL of your instance (for example <code>https://tasks.example.com</code> — HTTPS is recommended).
+      </p>
+      <h3>2. API Token vs. Username &amp; Password</h3>
+      <p>
+        <strong>Personal API Token (recommended):</strong> Generate a token starting with <code>tk_</code> in Vikunja under <em>Settings &rarr; API Tokens</em>. API tokens work reliably in background widgets, Apple Watch, Siri Shortcuts, and Share Extension without expiring.<br>
+        <strong>Username &amp; Password:</strong> Cima also supports interactive login and Vikunja 2.x rotating refresh sessions.
+      </p>
+      <h3>3. Quick Add Syntax</h3>
+      <ul>
+        <li><strong>Dates:</strong> <code>today</code>, <code>tomorrow</code>, weekdays (<code>mon..sun</code>), <code>DD.MM</code>, or Russian equivalents (<code>сегодня</code>, <code>завтра</code>, <code>пн..вс</code>).</li>
+        <li><strong>Time:</strong> <code>at 14:30</code> or <code>в 14:30</code>.</li>
+        <li><strong>Priority:</strong> <code>!1</code> to <code>!5</code>, <code>!high</code>, <code>!urgent</code>.</li>
+        <li><strong>Project &amp; Labels:</strong> <code>#ProjectName</code> and <code>*LabelName</code>.</li>
+      </ul>
+      <h3>4. Two-Way Apple Reminders &amp; Calendar Sync</h3>
+      <p>
+        Enable <em>Sync with Apple Reminders</em> in Cima Settings. Dated tasks appear both in Apple Reminders and natively in Apple Calendar with clickable completion checkboxes. Changes made in the dedicated <strong>Cima</strong> Reminders list sync back automatically.
+      </p>
+      <h3>5. Siri &amp; Apple Watch</h3>
+      <p>
+        Use phrases like <em>"Add task to Cima"</em>, <em>"Today's tasks in Cima"</em>, or <em>"Inbox in Cima"</em> (also works in Russian: <em>«Добавь задачу в Сима»</em>). On Apple Watch, credentials and your Primary Tab preference (Today vs. Inbox) sync automatically from your iPhone.
+      </p>
+    </section>
+
+    <section class="section-box">
+      <h2>Поддержка (RU)</h2>
+      <p>
+        Для стабильной работы виджетов, часов Apple Watch и Siri рекомендуется вход по <strong>персональному API-токену</strong> (<code>tk_...</code>), созданному в настройках вашей Vikunja. Для просмотра приложения без сервера доступна кнопка <strong>«Попробовать демо-режим»</strong> на экране входа.
+      </p>
+      <p>
+        Если нашли ошибку или есть предложение — создайте обращение в <a href="https://github.com/PeoneEr/cima-app/issues">GitHub Issues</a>.
+      </p>
+    </section>
+
+    <footer>
+      <span>Need help? <a href="https://github.com/PeoneEr/cima-app/issues">Open an Issue on GitHub</a></span>
+      <span><a href="index.html">Overview</a> · <a href="privacy.html">Privacy Policy</a></span>
+    </footer>
+  </div>
+</body>
+</html>
