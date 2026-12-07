@@ -26,11 +26,11 @@
     <section class="section-box">
       <h2>English</h2>
       <p>
-        <strong>Cima</strong> does not collect, track, sell, or share any personal data, usage analytics, or crash telemetry.
+        <strong>Cima</strong> does not collect, track, sell, or share any personal data or usage analytics. Optional anonymous crash diagnostics can be toggled at any time in Settings.
       </p>
       <h3>1. Direct Server Connection</h3>
       <p>
-        Cima communicates exclusively with the self-hosted Vikunja server address that you explicitly enter. The developer operates no backend proxy, cloud sync service, or telemetry endpoint for Cima.
+        Cima communicates exclusively with the self-hosted Vikunja server address that you explicitly enter. The developer operates no backend proxy or cloud sync service for Cima.
       </p>
       <h3>2. Local Storage &amp; Credentials</h3>
       <ul>
@@ -44,7 +44,14 @@
         <li><strong>Apple Reminders:</strong> Requested only if you enable two-way Reminders sync in Settings. Tasks synced to Apple Reminders stay in your own Apple account / Reminders database.</li>
         <li><strong>Notifications:</strong> Used solely for local task due-date and morning reminders scheduled on your device.</li>
       </ul>
-      <h3>4. Contact</h3>
+      <h3>4. Anonymous Crash Reports</h3>
+      <ul>
+        <li>When enabled (default), Cima sends anonymous crash diagnostics to the developer's self-hosted Sentry-compatible crash-reporting server to help diagnose and fix app crashes.</li>
+        <li>Reports contain only technical crash data: stack traces, app version, operating system version, and device model.</li>
+        <li>Task titles, notes, Vikunja server URLs, credentials, network request logs, screenshots, view hierarchies, and user identifiers are stripped and never transmitted.</li>
+        <li>Crash reporting is not linked to your identity and is never used for tracking or advertising. You can disable it at any time in <strong>Settings → Privacy → Send anonymous crash reports</strong>.</li>
+      </ul>
+      <h3>5. Contact</h3>
       <p>
         For privacy questions, please open an issue on <a href="https://github.com/PeoneEr/cima-app/issues">GitHub</a>.
       </p>
@@ -53,11 +60,11 @@
     <section class="section-box">
       <h2>Русский</h2>
       <p>
-        <strong>Cima</strong> не собирает, не отслеживает, не продаёт и не передаёт третьим лицам ваши персональные данные, аналитику использования или телеметрию.
+        <strong>Cima</strong> не собирает, не отслеживает, не продаёт и не передаёт третьим лицам ваши персональные данные или аналитику использования. Отправку анонимных отчётов о сбоях можно отключить в настройках.
       </p>
       <h3>1. Прямое подключение к вашему серверу</h3>
       <p>
-        Приложение подключается исключительно к тому self-hosted серверу Vikunja, адрес которого вы указали вручную. Разработчик не использует никаких промежуточных серверов, облачной аналитики или трекеров.
+        Приложение подключается исключительно к тому self-hosted серверу Vikunja, адрес которого вы указали вручную. Разработчик не использует промежуточных серверов или облачных трекеров.
       </p>
       <h3>2. Локальное хранение данных</h3>
       <ul>
@@ -71,7 +78,14 @@
         <li><strong>Напоминания Apple:</strong> запрашиваются только при включении двусторонней синхронизации в настройках.</li>
         <li><strong>Уведомления:</strong> планируются локально на устройстве для напоминания о сроках задач.</li>
       </ul>
-      <h3>4. Контакты</h3>
+      <h3>4. Анонимные отчёты о сбоях</h3>
+      <ul>
+        <li>Когда опция включена (по умолчанию), Cima отправляет анонимные диагностические отчёты на собственный Sentry-совместимый сервер разработчика для выявления и исправления сбоев приложения.</li>
+        <li>В отчёт попадают только технические сведения о падении: стек вызовов, версия приложения, версия ОС и модель устройства.</li>
+        <li>Названия задач, заметки, адрес вашего сервера Vikunja, токены доступа, HTTP-запросы, скриншоты и персональные идентификаторы исключаются и никогда не передаются.</li>
+        <li>Эти данные не связываются с вашей личностью и не используются для трекинга. Отключить отправку можно в любой момент в разделе <strong>Настройки → Конфиденциальность → Отправлять анонимные отчёты о сбоях</strong>.</li>
+      </ul>
+      <h3>5. Контакты</h3>
       <p>
         По вопросам конфиденциальности можно обратиться через <a href="https://github.com/PeoneEr/cima-app/issues">GitHub Issues</a>.
       </p>
